@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-seal; }
+}
+
+@layer components {
+  .field { @apply w-full rounded-md border border-line bg-white px-3 py-2.5 text-sm placeholder:text-slate-400 focus:border-seal focus:outline-none focus:ring-2 focus:ring-seal/20; }
+  .label { @apply mb-1 block text-sm font-medium; }
+  .btn { @apply inline-flex items-center justify-center rounded-md bg-seal px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-seal-dark disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-3 py-1.5 text-sm font-medium hover:border-seal hover:text-seal; }
+  .panel { @apply rounded-lg border border-line bg-white p-6; }
+}
