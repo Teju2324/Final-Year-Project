@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # DocVerify – A Cryptographic Framework for Secure Digital Document Authentication and Verification
 *Using QR Codes, SHA-256 Hashing, and RSA Digital Signatures*
 
@@ -140,4 +140,4 @@ Done: register a document on the live site, scan its QR code with your phone, an
 =======
 # Final-Year-Project
 Developed a Cryptographic Framework for Secure Digital Document Authentication and Verification using SHA-256, RSA digital signatures, and QR codes to authenticate academic documents, detect tampering, and enable instant verification. Built with React.js, Node.js, Express.js, and Supabase.
->>>>>>> b2328a9589c1d35dc6541faa25fb3496b31a1a42
+
