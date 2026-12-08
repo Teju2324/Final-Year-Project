@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DocVerify – A Cryptographic Framework for Secure Digital Document Authentication and Verification
 *Using QR Codes, SHA-256 Hashing, and RSA Digital Signatures*
 
@@ -136,3 +137,7 @@ Done: register a document on the live site, scan its QR code with your phone, an
 - Issuer login uses JWT; verify and login endpoints are rate-limited; file size capped at 4 MB.
 - A QR code only carries a link. It does not prove authenticity by itself; the hash and signature checks do.
 - Issuer login is a single admin account from environment variables. Multiple issuers with Supabase Auth would be a future enhancement.
+=======
+# Final-Year-Project
+Developed a Cryptographic Framework for Secure Digital Document Authentication and Verification using SHA-256, RSA digital signatures, and QR codes to authenticate academic documents, detect tampering, and enable instant verification. Built with React.js, Node.js, Express.js, and Supabase.
+>>>>>>> b2328a9589c1d35dc6541faa25fb3496b31a1a42
